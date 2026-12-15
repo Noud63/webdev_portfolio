@@ -13,7 +13,7 @@ function App() {
       />
       <div className="relative">
         <Header />
-        <div className="flex flex-row flex flex-row pb-12 max-sm:flex-col mx-6 max-sm:mx-2">
+        <div className="flex flex-row flex flex-row pb-12 max-sm:flex-col mx-6 max-sm:mx-2 max-xmd:gap-4">
           <Stack />
           <Arrow_right />
           <Projects />

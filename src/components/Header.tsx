@@ -2,7 +2,7 @@ const Header = () => {
   return (
     <header className="mx-6 pb-2 pt-6 max-md:mx-2">
       <div className="flex flex-col">
-        <span className="flex flex-col text-6xl text-[#ff7000] tracking-widest leading-none max-md:text-4xl max-md:text-center">
+        <span className="flex flex-col text-6xl text-[#ff7000] tracking-widest leading-none max-md:text-4xl max-md:text-center max-xmd:text-[3.5rem]">
           <span>HI, I'M <span className="max-md:hidden">NOUD VAN DUN</span> </span>
           <span className="md:hidden">NOUD VAN DUN</span>
         </span>

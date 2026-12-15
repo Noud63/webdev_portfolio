@@ -13,6 +13,73 @@
   --breakpoint-2xl: 96rem; /* 1536px */
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes float-around {
+  0%, 100% {
+    left: 20%;
+    top: 20%;
+    transform: translate(-50%, -50%);
+  }
+  25% {
+    left: 82%;
+    top: 35%;
+    transform: translate(-50%, -50%);
+  }
+  50% {
+    left: 72%;
+    top: 82%;
+    transform: translate(-50%, -50%);
+  }
+  75% {
+    left: 18%;
+    top: 68%;
+    transform: translate(-50%, -50%);
+  }
+}
+
+@media only screen and (max-width: 850px) {
+  @keyframes float-around {
+  0%, 100% {
+    left: 20%;
+    top: 10%;
+    transform: translate(-50%, -50%);
+  }
+  25% {
+    left: 82%;
+    top: 35%;
+    transform: translate(-50%, -50%);
+  }
+  50% {
+    left: 72%;
+    top: 82%;
+    transform: translate(-50%, -50%);
+  }
+  75% {
+    left: 18%;
+    top: 68%;
+    transform: translate(-50%, -50%);
+  }
+}
+}
+
+
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-\[float-around_12s_linear_infinite\] {
+    animation: none;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+}
+
 @font-face {
   font-family: "Baskerville";
   src: url("/fonts/Baskerville.otf") format("otf");
