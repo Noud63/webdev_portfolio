@@ -10,7 +10,7 @@ const Projects = () => {
       <div className="relative max-xlg:text-[12px] min-h-full">
         <div className="flex min-h-72 flex-col items-center justify-center text-lg w-full h-full rounded-xl">
         <a href="#projectsselect" className="flex justify-center rounded-full px-10 py-1 border border-[#ff7000] cursor-pointer">
-          Projects
+          View Projects
         </a>
       </div>
         <div className="absolute whitespace-nowrap animate-[float-around_12s_ease-in-out_infinite] [animation-delay:-2s] [animation-direction:reverse] ">
