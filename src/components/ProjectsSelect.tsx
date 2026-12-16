@@ -1,42 +1,48 @@
 const ProjectsSelect = () => {
+
+  const projects = [
+    {
+      name: "Staatsliedenbuurt",
+      image: "/images/staatslieden.png" 
+    },
+    {
+      name: "Art in Amsterdam",
+      image: "/images/artinamsterdam.png" 
+    },
+    {
+      name: "Real Estate Agent",
+      image: "/images/elliecastelli.png" 
+    },
+    {
+      name: "KNVB Eredivisie",
+      image: "/images/eredivisie.png" 
+    },
+    {
+      name: "Search Recipes",
+      image: "/images/recipes.png" 
+    },
+    {
+      name: "Staatsliedenbuurt",
+      image: "/images/staatslieden.png" 
+    }
+]
   return (
     <div
-      className="flex text-2xl h-[700px] text-[#ff7000] mx-6 border-b-4 border-dotted border-[#ff7000] mb-40 border-t-4 border-dotted border-[#ff7000]"
+      className="flex text-2xl h-auto text-[#ff7000] mx-6 border-b-4 border-dotted border-[#ff7000] mb-40 
+      border-t-4 border-dotted border-[#ff7000] pb-20 max-xmd:text-xl max-sm:mx-2 max-xsm:text-lg max-xsm:pb-14"
       id="projectsselect"
     >
-      <div className="flex mt-12 mx-20 w-full justify-between">
-        <div className="max-w-[200px] flex flex-col items-center">
+      <div className="grid grid-cols-3 mt-20 w-full gap-20 max-md:grid-cols-2 max-xsm:gap-10 max-xsm:mt-12 max-xxsm:grid-cols-1">
+        {projects.map((project) => (
+        <div key={project.name} className="flex flex-col items-center cursor-pointer">
           <img
-            src="/images/staatslieden.png"
+            src={project.image}
             alt=""
-            className="border-4 rounded-full"
+            className="border-4 rounded-full w-[200px] max-xsm:w-[150px]"
           />
-          <div className="mt-8">Staatslieden</div>
-        </div>
-        <div className="max-w-[200px] flex flex-col items-center">
-          <img
-            src="/images/elliecastelli.png"
-            alt=""
-            className="border-4 rounded-full"
-          />
-          <div className="mt-8">Art in Amsterdam</div>
-        </div>
-        <div className="max-w-[200px] flex flex-col items-center">
-          <img
-            src="/images/staatslieden.png"
-            alt=""
-            className="border-4 rounded-full"
-          />
-          <div className="mt-8">Real Estate Agent</div>
-        </div>
-        <div className="max-w-[200px] flex flex-col items-center">
-          <img
-            src="/images/elliecastelli.png"
-            alt=""
-            className="border-4 rounded-full"
-          />
-          <div className="mt-8">KNVB Eredivisie</div>
-        </div>
+          <div className="mt-8">{project.name}</div>
+        </div>))}
+        
       </div>
     </div>
   );
