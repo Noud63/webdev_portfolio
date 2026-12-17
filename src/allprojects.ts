@@ -7,10 +7,12 @@ export const allProjects: Project[] = [
     thumb: "/images/staatslieden_2.png",
     images: ["/images/staatslieden_2.png"],
     link: "/project",
-    title: "Staatlieden",
+    title: "Staatslieden",
     paragraphs: [
-      { header: "Staatsliedenbuurt is a Nextjs app router application.", text: "" },
+      { header: "Staatslieden is a Nextjs app router application.", text: "" },
     ],
+    stack: ["Next.js, React, Tailwind, Auth.js, OAuth 2.0, "],
+    demo: "https://www.staatsliedenbuurtamsterdam.nl/nl"
   },
   {
     id: "artinamsterdam",
@@ -21,7 +23,9 @@ export const allProjects: Project[] = [
     title: "Art in Amsterdam",
     paragraphs: [
       { header: "Art in Amsterdam is a Nextjs app router application.", text: "" }
-    ]
+    ],
+    stack: ["Nextjs, React, Tailwind, "],
+    demo: "https://artinamsterdam-nextjs.vercel.app/"
   },
   {
     id: "realestateagent",
@@ -33,6 +37,8 @@ export const allProjects: Project[] = [
     paragraphs: [
       { header: "Real Estate Agent is a React/Redux Toolkit application.", text: "" },
     ],
+    stack: ["React, Redux Toolkit, Sass"],
+    demo: ""
   },
   {
     id: "eredivisie",
@@ -44,6 +50,8 @@ export const allProjects: Project[] = [
     paragraphs: [
       { header: "KNVB Eredivisie is a Nextjs app router application.", text: "" },
     ],
+    stack: [""],
+    demo: ""
   },
   {
     id: "searchrecipes",
@@ -55,6 +63,8 @@ export const allProjects: Project[] = [
     paragraphs: [
       {header: "Search Recipes is a Vanilla JavaScript ES6 modules application.", text: ""}
     ],
+    stack: [""],
+    demo: ""
   },
   {
     id: "noudvandun",
@@ -66,5 +76,7 @@ export const allProjects: Project[] = [
     paragraphs: [
       { header: "Noud van Dun is a React application.", text: "" }
     ],
-  },
+    stack: [""],
+    demo: ""
+  }
 ];

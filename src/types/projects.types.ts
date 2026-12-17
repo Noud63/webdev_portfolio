@@ -11,4 +11,6 @@ export interface Project {
   images: string[];
   title: string;
   link: string;
+  stack: string[];
+  demo: string;
 }

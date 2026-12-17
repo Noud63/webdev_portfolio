@@ -3,8 +3,7 @@ import Stack from "./components/Stack";
 import Projects from "./components/Projects";
 import Arrow_right from "./components/ArrowRight";
 import ProjectsSelect from "./components/ProjectsSelect";
-// import { Outlet } from "react-router-dom";
-
+import ContactAndLinks from "./components/ContactAndLinks";
 
 function App() {
   return (
@@ -21,6 +20,7 @@ function App() {
           <Projects />
         </div>
         <ProjectsSelect />
+        <ContactAndLinks />
       </div>
     </div>
   );
