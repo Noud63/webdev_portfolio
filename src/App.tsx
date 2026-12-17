@@ -3,6 +3,8 @@ import Stack from "./components/Stack";
 import Projects from "./components/Projects";
 import Arrow_right from "./components/ArrowRight";
 import ProjectsSelect from "./components/ProjectsSelect";
+// import { Outlet } from "react-router-dom";
+
 
 function App() {
   return (
