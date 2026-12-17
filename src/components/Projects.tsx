@@ -10,8 +10,8 @@ const Projects = () => {
       
       <div className="relative flex items-center max-xlg:text-[12px] min-h-[600px]">
         <div className="flex items-center justify-center text-lg w-full h-full rounded-xl">
-        <a href="#projectsselect" className="flex justify-center rounded-full px-10 py-1 border border-[#ff7000] cursor-pointer">
-          View Projects
+        <a href="#projectsselect" className="flex justify-center rounded-full w-[190px] px-6 py-1 border border-[#ff7000] cursor-pointer max-xlg:w-[140px] ">
+          Take a Dip
         </a>
       </div>
         <div className="absolute whitespace-nowrap text-xl animate-[float-around_12s_ease-in-out_infinite] [animation-delay:-2s] [animation-direction:reverse] ">

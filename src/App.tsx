@@ -12,7 +12,7 @@ function App() {
         className="fixed inset-0 bg-[url(/images/raster_2.png)] bg-cover opacity-20 bg-no-repeat pointer-events-none"
         aria-hidden="true"
       />
-      <div className="relative">
+      
         <Header />
         <div className="flex flex-row flex flex-row pb-12 max-sm:flex-col mx-6 max-sm:mx-2 max-xmd:gap-4">
           <Stack />
@@ -22,7 +22,7 @@ function App() {
         <ProjectsSelect />
         <ContactAndLinks />
       </div>
-    </div>
+  
   );
 }
 export default App;
