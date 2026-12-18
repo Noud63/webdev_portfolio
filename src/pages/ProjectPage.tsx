@@ -1,12 +1,15 @@
-import { useParams } from "react-router-dom";
+import { useParams, ScrollRestoration } from "react-router-dom";
 import { allProjects } from "../allprojects";
 import type { Project } from "../types/projects.types";
+import { Link } from "react-router-dom";
 
 function ProjectPage() {
   const { id } = useParams<{ id: string }>();
 
   // Find the project by ID
-  const project: Project | undefined = allProjects.find(project => project.id === id);
+  const project: Project | undefined = allProjects.find(
+    (project) => project.id === id,
+  );
 
   if (!project) {
     return (
@@ -17,44 +20,82 @@ function ProjectPage() {
   }
 
   return (
-    <div className="min-h-screen projectpage text-[#ff7000]">
+    <div className="min-h-screen text-[#ff7000] px-6 max-xsm:px-2 mb-20 max-w-[1230px] mx-auto">
+      <div
+        className="fixed inset-0 bg-[url(/images/raster_2.png)] bg-cover opacity-20 bg-no-repeat pointer-events-none"
+        aria-hidden="true"
+      />
+      <div className="h-auto relative mx-auto px-4 sm:px-6 lg:px-8 border mt-14 rounded-4xl pb-0 max-xsm:px-2 max-xsm:border-none pb-20">
+        <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#ff7000] text-center w-[190px] py-1 text-[#1d0431] px-6 text-xl rounded-full shadow-[0_0_30px_#ff7000] ">
+          Selected Project
+        </div>
+        <h1 className="flex flex-col text-xl font-semibold mt-12 max-xsm:pt-12">
+          <span className="border-b w-fit">Name: </span>
+          <span>{project.title.toUpperCase()}</span>
+        </h1>
 
-      <div className="mx-auto px-4 sm:px-6 lg:px-8 ">
-        <h1 className="text-4xl font-bold py-4 mb-8">{project.title.toUpperCase()}</h1>
+        <section className="mt-6">
+          {project.description.map((desc, index) => (
+            <div key={index}>
+              <h2 className="flex flex-col">
+                <span className="text-xl font-semibold w-fit border-b">Description: </span>
+                <span className="text-lg">{desc.header}</span>
+              </h2>
+              <p className="text-lg whitespace-pre-line">{desc.alinea1}</p>
+              <p className="text-lg whitespace-pre-line">{desc.alinea2}</p>
+            </div>
+          ))}
+        </section>
 
-        {/* Project image gallery */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+        <section>
+          <div className="flex flex-wrap mt-6">
+            <span className="text-xl font-semibold pr-2 w-fit border-b">Stack:</span>
+            {project?.stack.map((tool) => (
+              <span className="text-lg pr-2">{tool},</span>
+            ))}
+          </div>
+        </section>
+
+        
+
+        <section className="flex flex-col mt-6">
+          <span className="text-xl font-semibold pr-2 w-fit border-b">Features:</span>
+            {project.features.map((feature) => (
+              <div className="text-lg">{feature.header}</div>
+              ))}
+              
+        </section>
+
+        <section className="flex flex-col mt-6">
+          <span className="text-xl font-semibold pr-2 w-fit border-b">Demo:</span>
+          <a href={project.demo} target="_blank" rel="noopener noreferrer">
+            <span className="text-lg pr-2">{project.demo}</span>
+          </a>
+        </section>
+
+        <section className="text-xl font-semibold mt-6 w-fit border-b">Screens:</section>
+        <div className="flex flex-wrap gap-8 mt-6">
           {project.images.map((image, index) => (
-            <div key={index} className="overflow-hidden">
+            <div key={index} className="overflow-hidden cursor-pointer">
               <img
                 src={image}
-                alt={`${project.name} ${index + 1}`}
-                className="max-w-[200px] h-auto object-cover"
+                alt={project.name}
+                className="max-h-[200px] w-auto object-cover"
               />
             </div>
           ))}
         </div>
 
-        {/* Project details */}
-        <div className="prose max-w-none">
-          {project.paragraphs.map((paragraph, index) => (
-            <div key={index} className="mb-6">
-              <h2 className="text-2xl font-semibold mb-3">{paragraph.header}</h2>
-              <p className="text-lg leading-relaxed">{paragraph.text}</p>
-            </div>
-          ))}
-        </div>
-
-        {/* Back to projects button */}
-        <div className="mt-12">
-          <a
-            href="/"
-            className="inline-flex items-center px-6 py-3 border border-[#ff7000] text-base font-medium rounded-full"
+        <div className="mt-16 w-full justify-center text-center">
+          <Link
+            to="/"
+            className="w-[190px] flex justify-center inline-flex items-center px-6 py-2 border border-[#ff7000] text-base font-medium rounded-full"
           >
             Back to Projects
-          </a>
+          </Link>
         </div>
       </div>
+      <ScrollRestoration />
     </div>
   );
 }

@@ -5,78 +5,147 @@ export const allProjects: Project[] = [
     id: "staatslieden",
     name: "Staatslieden",
     thumb: "/images/staatslieden_2.png",
-    images: ["/images/staatslieden_2.png"],
-    link: "/project",
-    title: "Staatslieden",
-    paragraphs: [
-      { header: "Staatslieden is a Nextjs app router application.", text: "" },
+    images: [
+      "/images/screens/staatslieden_mobile.png",
+      "/images/screens/staatslieden_mobile_2.png",
+      "/images/screens/staatslieden_mobile_3.png",
     ],
-    stack: ["Next.js, React, Tailwind, Auth.js, OAuth 2.0, "],
-    demo: "https://www.staatsliedenbuurtamsterdam.nl/nl"
+    title: "Staatslieden",
+    description: [
+      {
+        header:
+          "A Next.js application dedicated to De Staatsliedenbuurt, a neighbourhood in the western part of Amsterdam.",
+        alinea1:
+          "Staatsliedenbuurt Amsterdam is a comprehensive, bilingual web application dedicated to the Staatsliedenbuurt neighbourhood in Amsterdam-West.\nThe platform brings together local information, community interaction, neighbourhood history, demographics, news, cultural activities and practical services in one central digital environment.",
+        alinea2: "",
+      },
+    ],
+    stack: [
+      "Next.js",
+      "React",
+      "Tailwind",
+      "NextAuth.js",
+      "OAuth 2.0",
+      "Next-intl",
+      "Cloudinary",
+      "MongoDB",
+      "SWR",
+    ],
+    features: [
+      {
+        header: "A feature-rich, interactive neighbourhood web application",
+        alinea1: "",
+        alinea2: "",
+      },
+    ],
+    demo: "https://www.staatsliedenbuurtamsterdam.nl/nl",
   },
   {
     id: "artinamsterdam",
     name: "Art in Amsterdam",
     thumb: "/images/artinamsterdam_2.png",
     images: ["/images/artinamsterdam_2.png"],
-    link: "/artinamsterdam",
     title: "Art in Amsterdam",
-    paragraphs: [
-      { header: "Art in Amsterdam is a Nextjs app router application.", text: "" }
+    description: [
+      {
+        header: "Art in Amsterdam is a Nextjs app router application.",
+        alinea1: "",
+      },
     ],
-    stack: ["Nextjs, React, Tailwind, "],
-    demo: "https://artinamsterdam-nextjs.vercel.app/"
+    stack: ["Nextjs", "React", "Tailwind"],
+    features: [
+      {
+        header: "",
+        alinea1: "",
+        alinea2: "",
+      },
+    ],
+    demo: "https://artinamsterdam-nextjs.vercel.app/",
   },
   {
     id: "realestateagent",
     name: "Real Estate Agent",
     thumb: "/images/elliecastelli_2.png",
     images: ["/images/elliecastelli_2.png"],
-    link: "/realestateagent",
     title: "Real Estate Agent",
-    paragraphs: [
-      { header: "Real Estate Agent is a React/Redux Toolkit application.", text: "" },
+    description: [
+      {
+        header: "Real Estate Agent is a React/Redux Toolkit application.",
+        alinea1: "",
+      },
     ],
-    stack: ["React, Redux Toolkit, Sass"],
-    demo: ""
+    stack: ["React", "Redux Toolkit", "Sass"],
+    features: [
+      {
+        header: "",
+        alinea1: "",
+        alinea2: "",
+      },
+    ],
+    demo: "",
   },
   {
     id: "eredivisie",
     name: "KNVB Eredivisie",
     thumb: "/images/eredivisie_2.png",
     images: ["/images/eredivisie_2.png"],
-    link: "/eredivisie",
     title: "KNVB Eredivisie",
-    paragraphs: [
-      { header: "KNVB Eredivisie is a Nextjs app router application.", text: "" },
+    description: [
+      {
+        header: "KNVB Eredivisie is a Nextjs app router application.",
+        alinea1: "",
+      },
     ],
     stack: [""],
-    demo: ""
+    features: [
+      {
+        header: "",
+        alinea1: "",
+        alinea2: "",
+      },
+    ],
+    demo: "",
   },
   {
     id: "searchrecipes",
     name: "Search Recipes",
     thumb: "/images/recipes_2.png",
     images: ["/images/recipes_2.png"],
-    link: "/searchrecipes",
     title: "Search Recipes",
-    paragraphs: [
-      {header: "Search Recipes is a Vanilla JavaScript ES6 modules application.", text: ""}
+    description: [
+      {
+        header:
+          "Search Recipes is a Vanilla JavaScript ES6 modules application.",
+        alinea1: "",
+      },
     ],
     stack: [""],
-    demo: ""
+    features: [
+      {
+        header: "",
+        alinea1: "",
+        alinea2: "",
+      },
+    ],
+    demo: "",
   },
   {
     id: "noudvandun",
     name: "Art",
     thumb: "/images/noudvandun_2.png",
     images: ["/images/noudvandun_2.png"],
-    link: "/noudvandun",
     title: "Noud van Dun",
-    paragraphs: [
-      { header: "Noud van Dun is a React application.", text: "" }
+    description: [
+      { header: "Noud van Dun is a React application.", alinea1: "" },
     ],
     stack: [""],
-    demo: ""
-  }
+    features: [
+      {
+        header: "",
+        alinea1: "",
+        alinea2: "",
+      },
+    ],
+    demo: "",
+  },
 ];
