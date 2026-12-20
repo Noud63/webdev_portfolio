@@ -47,6 +47,9 @@ const Projects = () => {
         <div className="absolute opacity-90 whitespace-nowrap animate-[float-around_35s_ease-in-out_infinite] [animation-direction:reverse]">
           Take a Break
         </div>
+        <div className="absolute opacity-70 whitespace-nowrap animate-[float-diagonal_28s_ease-in-out_infinite] [animation-direction:reverse]">
+          Countries of Europe
+        </div>
       </div>
     </div>
   );

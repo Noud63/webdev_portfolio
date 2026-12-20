@@ -47,9 +47,10 @@ function ProjectPage() {
           ))}
         </section>
 
-        <section>
-          <div className="flex flex-wrap mt-6">
-            <span className="text-xl font-semibold pr-2 w-fit border-b">Stack:</span>
+        <section className="mt-6">
+          <header className="text-xl font-semibold pr-2 w-fit border-b">Stack:</header>
+          <div className="flex flex-wrap">
+            
             {project?.stack.map((tool) => (
               <span className="text-lg pr-2">{tool},</span>
             ))}

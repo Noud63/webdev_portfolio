@@ -8,19 +8,21 @@ const ContactAndLinks = () => {
         <div className="absolute -top-4 left-1/2 -translate-x-1/2 text-xl bg-[#ff7000] text-[#1d0431] px-10 py-1 rounded-full shadow-[0_0_30px_#ff7000]">
           Contact
         </div>
-        <div>Email:noudvandun@gmail.com</div>
+        <div className="w-full flex justify-center gap-2">
+          <img src="/images/email.png" alt="" className="w-[30px]"/>noudvandun@gmail.com
+          </div>
        </div>
         <div className="relative flex justify-center items-center flex-col w-1/2 h-[200px] border border-[#ff7000] rounded-4xl max-xmd:w-full max-xmd:mt-8">
         <div className="absolute -top-4 left-1/2 -translate-x-1/2 text-xl bg-[#ff7000] text-[#1d0431] px-10 py-1 rounded-full shadow-[0_0_30px_#ff7000]">
           Links
         </div>
-        <div>
+        <div className="flex w-full justify-center">
           <a
             href="https://www.noudvandun.nl"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Art: My work as an artist and more...
+            <div className="flex w-full items-center gap-2"><img src="/images/link.png" alt="" className="w-[20px] h-[20px] rotate-45"/><span>My work as an artist</span></div>
           </a>
         </div>
         <div>
@@ -29,7 +31,16 @@ const ContactAndLinks = () => {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Github: All repo's at github
+            <div className="flex w-full items-center gap-2"><img src="/images/link.png" alt="" className="w-[20px] h-[20px] rotate-45"/><span>All repo's at Github</span></div>
+          </a>
+        </div>
+        <div>
+          <a
+            href="https://www.linkedin.com/in/a-j-h-dun-270b665b/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div className="flex w-full items-center gap-2"><img src="/images/link.png" alt="" className="w-[20px] h-[20px] rotate-45"/><span>LinkedIn</span></div>
           </a>
         </div>
       </div>

@@ -4,7 +4,7 @@ export const allProjects: Project[] = [
   {
     id: "staatslieden",
     name: "Staatslieden",
-    thumb: "/images/staatslieden_2.png",
+    thumb: "/images/staatslieden.png",
     images: [
       "/images/screens/staatslieden_mobile.png",
       "/images/screens/staatslieden_mobile_2.png",
@@ -43,7 +43,7 @@ export const allProjects: Project[] = [
   {
     id: "artinamsterdam",
     name: "Art in Amsterdam",
-    thumb: "/images/artinamsterdam_2.png",
+    thumb: "/images/artinamsterdam.png",
     images: ["/images/artinamsterdam_2.png"],
     title: "Art in Amsterdam",
     description: [
@@ -65,7 +65,7 @@ export const allProjects: Project[] = [
   {
     id: "realestateagent",
     name: "Real Estate Agent",
-    thumb: "/images/elliecastelli_2.png",
+    thumb: "/images/elliecastelli.png",
     images: ["/images/elliecastelli_2.png"],
     title: "Real Estate Agent",
     description: [
@@ -87,7 +87,7 @@ export const allProjects: Project[] = [
   {
     id: "eredivisie",
     name: "KNVB Eredivisie",
-    thumb: "/images/eredivisie_2.png",
+    thumb: "/images/eredivisie.png",
     images: ["/images/eredivisie_2.png"],
     title: "KNVB Eredivisie",
     description: [
@@ -109,7 +109,7 @@ export const allProjects: Project[] = [
   {
     id: "searchrecipes",
     name: "Search Recipes",
-    thumb: "/images/recipes_2.png",
+    thumb: "/images/recipes.png",
     images: ["/images/recipes_2.png"],
     title: "Search Recipes",
     description: [
@@ -132,7 +132,7 @@ export const allProjects: Project[] = [
   {
     id: "noudvandun",
     name: "Art",
-    thumb: "/images/noudvandun_2.png",
+    thumb: "/images/noudvandun.png",
     images: ["/images/noudvandun_2.png"],
     title: "Noud van Dun",
     description: [
