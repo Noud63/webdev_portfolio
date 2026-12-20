@@ -6,6 +6,7 @@ export const allProjects: Project[] = [
     name: "Staatslieden",
     thumb: "/images/staatslieden.png",
     images: [
+      "/images/screens/staatslieden.png",
       "/images/screens/staatslieden_mobile.png",
       "/images/screens/staatslieden_mobile_2.png",
       "/images/screens/staatslieden_mobile_3.png",
@@ -44,7 +45,7 @@ export const allProjects: Project[] = [
     id: "artinamsterdam",
     name: "Art in Amsterdam",
     thumb: "/images/artinamsterdam.png",
-    images: ["/images/artinamsterdam_2.png"],
+    images: ["/images/screens/artinamsterdam.png", "/images/screens/artinamsterdam_mobile.png"],
     title: "Art in Amsterdam",
     description: [
       {
@@ -52,7 +53,7 @@ export const allProjects: Project[] = [
         alinea1: "",
       },
     ],
-    stack: ["Nextjs", "React", "Tailwind"],
+    stack: ["Nextjs", "React", "Tailwind", "MongoDB", "OAuth 2.0"],
     features: [
       {
         header: "",

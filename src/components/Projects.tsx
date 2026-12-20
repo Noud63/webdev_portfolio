@@ -1,19 +1,22 @@
-
 const Projects = () => {
   return (
     <div className="relative flex mt-12 text-[#ff7000] flex-col min-h-[600px] border border-[#ff7000] rounded-4xl w-full max-w-[100%] max-xlg:max-w-[50%] max-sm:max-w-[100%]">
-      <div className="absolute w-[190px] -top-4 left-1/2 -translate-x-1/2 text-center text-xl bg-[#ff7000] 
-      text-[#1d0431] px-6 py-1 rounded-full shadow-[0_0_30px_#ff7000] max-xlg:px-10 max-xlg:w-[140px]">
+      <div
+        className="absolute w-[190px] -top-4 left-1/2 -translate-x-1/2 text-center text-xl bg-[#ff7000] 
+      text-[#1d0431] px-6 py-1 rounded-full shadow-[0_0_30px_#ff7000] max-xlg:px-10 max-xlg:w-[140px]"
+      >
         <span className="max-xlg:hidden">Projects</span> Pool
       </div>
 
-      
       <div className="relative flex items-center max-xlg:text-[12px] min-h-[600px]">
         <div className="flex items-center justify-center text-lg w-full h-full rounded-xl">
-        <a href="#projectsselect" className="flex justify-center rounded-full w-[190px] px-6 py-1 border border-[#ff7000] cursor-pointer max-xlg:w-[140px] ">
-          Take a Dip
-        </a>
-      </div>
+          <a
+            href="#projectsselect"
+            className="flex justify-center rounded-full w-[190px] px-6 py-1 border border-[#ff7000] cursor-pointer max-xlg:w-[140px] z-2"
+          >
+            Take a Dip
+          </a>
+        </div>
         <div className="absolute whitespace-nowrap text-xl animate-[float-around_12s_ease-in-out_infinite] [animation-delay:-2s] [animation-direction:reverse] ">
           Staatsliedenbuurt
         </div>
@@ -50,6 +53,29 @@ const Projects = () => {
         <div className="absolute opacity-70 whitespace-nowrap animate-[float-diagonal_28s_ease-in-out_infinite] [animation-direction:reverse]">
           Countries of Europe
         </div>
+      </div>
+      <div className="bgx-floating-bubbles" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
       </div>
     </div>
   );

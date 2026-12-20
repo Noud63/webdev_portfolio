@@ -2,9 +2,13 @@ import { useParams, ScrollRestoration } from "react-router-dom";
 import { allProjects } from "../allprojects";
 import type { Project } from "../types/projects.types";
 import { Link } from "react-router-dom";
+import LightBoxComponent from "../components/LightBoxComponent";
+import { useState } from "react";
 
 function ProjectPage() {
   const { id } = useParams<{ id: string }>();
+  const [lightboxImage, setLightboxImage] = useState<string | null>(null);
+  const [isLightboxOpen, setIsLightboxOpen] = useState(false);
 
   // Find the project by ID
   const project: Project | undefined = allProjects.find(
@@ -18,6 +22,15 @@ function ProjectPage() {
       </div>
     );
   }
+
+  const openLightbox = (image: string) => {
+    setLightboxImage(image);
+    setIsLightboxOpen(true);
+  };
+
+  const closeLightbox = () => {
+    setIsLightboxOpen(false);
+  };
 
   return (
     <div className="min-h-screen text-[#ff7000] px-6 max-xsm:px-2 mb-20 max-w-[1230px] mx-auto">
@@ -50,21 +63,21 @@ function ProjectPage() {
         <section className="mt-6">
           <header className="text-xl font-semibold pr-2 w-fit border-b">Stack:</header>
           <div className="flex flex-wrap">
-            
+
             {project?.stack.map((tool) => (
               <span className="text-lg pr-2">{tool},</span>
             ))}
           </div>
         </section>
 
-        
+
 
         <section className="flex flex-col mt-6">
           <span className="text-xl font-semibold pr-2 w-fit border-b">Features:</span>
             {project.features.map((feature) => (
               <div className="text-lg">{feature.header}</div>
               ))}
-              
+
         </section>
 
         <section className="flex flex-col mt-6">
@@ -77,7 +90,11 @@ function ProjectPage() {
         <section className="text-xl font-semibold mt-6 w-fit border-b">Screens:</section>
         <div className="flex flex-wrap gap-8 mt-6">
           {project.images.map((image, index) => (
-            <div key={index} className="overflow-hidden cursor-pointer">
+            <div
+              key={index}
+              className="overflow-hidden cursor-pointer"
+              onClick={() => openLightbox(image)}
+            >
               <img
                 src={image}
                 alt={project.name}
@@ -97,6 +114,14 @@ function ProjectPage() {
         </div>
       </div>
       <ScrollRestoration />
+
+      {isLightboxOpen && (
+        <LightBoxComponent
+          image={lightboxImage}
+          isOpen={isLightboxOpen}
+          onClose={closeLightbox}
+        />
+      )}
     </div>
   );
 }
