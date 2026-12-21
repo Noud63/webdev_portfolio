@@ -67,7 +67,7 @@ export const allProjects: Project[] = [
     id: "realestateagent",
     name: "Real Estate Agent",
     thumb: "/images/elliecastelli.png",
-    images: ["/images/elliecastelli_2.png"],
+    images: ["/images/screens/elliecastelli.png", "/images/screens/elliecastelli_mobile.png"],
     title: "Real Estate Agent",
     description: [
       {
@@ -89,7 +89,7 @@ export const allProjects: Project[] = [
     id: "eredivisie",
     name: "KNVB Eredivisie",
     thumb: "/images/eredivisie.png",
-    images: ["/images/eredivisie_2.png"],
+    images: ["/images/screens/eredivisie.png", "/images/screens/eredivisie_mobile.png"],
     title: "KNVB Eredivisie",
     description: [
       {
