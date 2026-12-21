@@ -67,7 +67,7 @@ export const allProjects: Project[] = [
     id: "realestateagent",
     name: "Real Estate Agent",
     thumb: "/images/elliecastelli.png",
-    images: ["/images/screens/elliecastelli.png", "/images/screens/elliecastelli_mobile.png"],
+    images: ["/images/screens/elliecastelli.png", "/images/screens/elliecastelli_1.png", "/images/screens/elliecastelli_mobile.png"],
     title: "Real Estate Agent",
     description: [
       {
@@ -75,7 +75,7 @@ export const allProjects: Project[] = [
         alinea1: "",
       },
     ],
-    stack: ["React", "Redux Toolkit", "Sass"],
+    stack: ["React", "Redux Toolkit", "Sass", "Express", "Stripe"],
     features: [
       {
         header: "",

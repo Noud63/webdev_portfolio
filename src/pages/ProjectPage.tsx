@@ -114,10 +114,11 @@ function ProjectPage() {
           ))}
         </div>
 
-        <div className="mt-16 w-full justify-center text-center">
+        <div className=" mt-16 w-full justify-center text-center">
           <Link
             to="/"
-            className="w-[190px] flex justify-center inline-flex items-center px-6 py-2 border border-[#ff7000] text-base font-medium rounded-full"
+            className="absolute -bottom-5 left-1/2 -translate-x-1/2 bg-[#1a022b] w-[190px] flex justify-center inline-flex items-center 
+            px-6 py-2 border border-[#ff7000] text-base font-medium rounded-full"
           >
             Back to Projects
           </Link>
