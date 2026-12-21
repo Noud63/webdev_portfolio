@@ -2,13 +2,11 @@ import { useParams, ScrollRestoration } from "react-router-dom";
 import { allProjects } from "../allprojects";
 import type { Project } from "../types/projects.types";
 import { Link } from "react-router-dom";
-import LightBoxComponent from "../components/LightBoxComponent";
 import { useState } from "react";
+import LightBoxComponent from "../components/LightBoxComponent";
 
 function ProjectPage() {
   const { id } = useParams<{ id: string }>();
-  const [lightboxImage, setLightboxImage] = useState<string | null>(null);
-  const [isLightboxOpen, setIsLightboxOpen] = useState(false);
 
   // Find the project by ID
   const project: Project | undefined = allProjects.find(
@@ -23,13 +21,21 @@ function ProjectPage() {
     );
   }
 
+  const [lightboxOpen, setLightboxOpen] = useState(false);
+  const [selectedImageIndex, setSelectedImageIndex] = useState<number | null>(null);
+
   const openLightbox = (image: string) => {
-    setLightboxImage(image);
-    setIsLightboxOpen(true);
+    // Find the index of the clicked image in the project's images array
+    const index = project.images.indexOf(image);
+    if (index !== -1) {
+      setSelectedImageIndex(index);
+      setLightboxOpen(true);
+    }
   };
 
   const closeLightbox = () => {
-    setIsLightboxOpen(false);
+    setLightboxOpen(false);
+    setSelectedImageIndex(null);
   };
 
   return (
@@ -63,42 +69,46 @@ function ProjectPage() {
         <section className="mt-6">
           <header className="text-xl font-semibold pr-2 w-fit border-b">Stack:</header>
           <div className="flex flex-wrap">
-
-            {project?.stack.map((tool) => (
-              <span className="text-lg pr-2">{tool},</span>
+            {project?.stack.map((tool, index) => (
+              <span key={index} className="text-lg pr-2">{tool}{index < project.stack.length - 1 ? ',' : ''}</span>
             ))}
           </div>
         </section>
 
-
-
         <section className="flex flex-col mt-6">
           <span className="text-xl font-semibold pr-2 w-fit border-b">Features:</span>
-            {project.features.map((feature) => (
-              <div className="text-lg">{feature.header}</div>
-              ))}
-
+          {project.features.map((feature, index) => (
+            <div key={index} className="mt-2">
+              <h3 className="text-lg font-medium">{feature.header}</h3>
+              {feature.alinea1 && <p className="text-lg mt-1">{feature.alinea1}</p>}
+              {feature.alinea2 && <p className="text-lg mt-1">{feature.alinea2}</p>}
+            </div>
+          ))}
         </section>
 
         <section className="flex flex-col mt-6">
           <span className="text-xl font-semibold pr-2 w-fit border-b">Demo:</span>
-          <a href={project.demo} target="_blank" rel="noopener noreferrer">
-            <span className="text-lg pr-2">{project.demo}</span>
-          </a>
+          {project.demo ? (
+            <a href={project.demo} target="_blank" rel="noopener noreferrer" className="text-lg pr-2 text-[#ff7000] hover:underline">
+              {project.demo}
+            </a>
+          ) : (
+            <span className="text-lg pr-2">No demo available</span>
+          )}
         </section>
 
         <section className="text-xl font-semibold mt-6 w-fit border-b">Screens:</section>
-        <div className="flex flex-wrap gap-8 mt-6">
+        <div className="grid grid-cols-4 mt-6 gap-[5%] max-xmd:grid-cols-2">
           {project.images.map((image, index) => (
             <div
               key={index}
-              className="overflow-hidden cursor-pointer"
+              className="overflow-hidden cursor-pointer rounded-lg w-fit"
               onClick={() => openLightbox(image)}
             >
               <img
                 src={image}
-                alt={project.name}
-                className="max-h-[200px] w-auto object-cover"
+                alt={`${project.title} screenshot ${index + 1}`}
+                className="h-full"
               />
             </div>
           ))}
@@ -107,7 +117,7 @@ function ProjectPage() {
         <div className="mt-16 w-full justify-center text-center">
           <Link
             to="/"
-            className="w-[190px] flex justify-center inline-flex items-center px-6 py-2 border border-[#ff7000] text-base font-medium rounded-full"
+            className="w-[190px] flex justify-center inline-flex items-center px-6 py-2 border border-[#ff7000] text-base font-medium rounded-full hover:bg-[#ff7000] hover:text-[#1d0431] transition-colors duration-300"
           >
             Back to Projects
           </Link>
@@ -115,10 +125,11 @@ function ProjectPage() {
       </div>
       <ScrollRestoration />
 
-      {isLightboxOpen && (
+      {lightboxOpen && selectedImageIndex !== null && (
         <LightBoxComponent
-          image={lightboxImage}
-          isOpen={isLightboxOpen}
+          images={project.images}
+          currentIndex={selectedImageIndex}
+          isOpen={lightboxOpen}
           onClose={closeLightbox}
         />
       )}

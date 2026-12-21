@@ -39,7 +39,7 @@ export const allProjects: Project[] = [
         alinea2: "",
       },
     ],
-    demo: "https://www.staatsliedenbuurtamsterdam.nl/nl",
+    demo: "https://www.staatsliedenbuurtamsterdam.nl",
   },
   {
     id: "artinamsterdam",

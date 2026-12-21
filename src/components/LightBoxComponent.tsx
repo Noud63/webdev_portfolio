@@ -1,28 +1,30 @@
-import React from "react";
 import Lightbox from "yet-another-react-lightbox";
 import "yet-another-react-lightbox/styles.css";
 
 interface LightBoxComponentProps {
-  image: string | null;
-  isOpen?: boolean;
-  onClose?: () => void;
+  images: string[];
+  currentIndex: number;
+  isOpen: boolean;
+  onClose: () => void;
 }
 
 const LightBoxComponent: React.FC<LightBoxComponentProps> = ({
-  image,
-  isOpen = false,
-  onClose
+  images,
+  currentIndex,
+  isOpen,
+  onClose,
 }) => {
-  const slides = image ? [{ src: image }] : [];
+  // Create slides array from images array
+  const slides = images.map(image => ({ src: image }));
 
   return (
     <Lightbox
       open={isOpen}
       close={onClose}
       slides={slides}
+      index={currentIndex}
       styles={{
-        '--yarl__bgColor': "#1d0431",
-        '--yarl__textColor': "#ff7000"
+        container:{'--yarl__color_backdrop': "rgba(0, 0, 0, .7)"}
       }}
     />
   );
