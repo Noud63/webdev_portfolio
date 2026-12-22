@@ -9,7 +9,7 @@ const ContactAndLinks = () => {
           Contact
         </div>
         <div className="w-full flex justify-center gap-2">
-          <img src="/images/email.png" alt="" className="w-[30px]"/>noudvandun@gmail.com
+          <img src={`${import.meta.env.BASE_URL}images/email.png`} alt="" className="w-[30px]"/>noudvandun@gmail.com
           </div>
        </div>
         <div className="relative flex justify-center items-center flex-col w-1/2 h-[200px] border border-[#ff7000] rounded-4xl max-xmd:w-full max-xmd:mt-8">
