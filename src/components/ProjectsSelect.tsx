@@ -16,7 +16,7 @@ const ProjectsSelect = () => {
         {allProjects?.map((project) => (
             <Link to={`/projects/${project.id}`} key={project.id} className="flex flex-col items-center cursor-pointer">
               <img
-                src={`${import.meta.env.BASE_URL}project.thumb`}
+                src={`${import.meta.env.BASE_URL}${project.thumb}`}
                 alt=""
                 className="border-2 rounded-full w-[200px] shadow-[0_0_30px_#ff7000] max-xmd:w-[150px] max-xsm:w-[100px]"
               />

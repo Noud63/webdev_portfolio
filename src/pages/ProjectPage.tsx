@@ -106,7 +106,7 @@ function ProjectPage() {
               onClick={() => openLightbox(image)}
             >
               <img
-                src={`${import.meta.env.BASE_URL}image`}
+                src={`${import.meta.env.BASE_URL}${image}`}
                 alt={`${project.title} screenshot ${index + 1}`}
                 className="h-full"
               />
