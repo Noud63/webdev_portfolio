@@ -67,7 +67,7 @@ export const allProjects: Project[] = [
     id: "realestateagent",
     name: "Real Estate Agent",
     thumb: "/images/elliecastelli.png",
-    images: ["/images/screens/elliecastelli.png", "/images/screens/elliecastelli_1.png", "/images/screens/elliecastelli_mobile.png"],
+    images: ["/images/screens/elliecastelli.png", "/images/screens/elliecastelli_1.png", "/images/screens/elliecastelli_mobile.png", "/images/screens/elliecastelli_mobile_1.png"],
     title: "Real Estate Agent",
     description: [
       {

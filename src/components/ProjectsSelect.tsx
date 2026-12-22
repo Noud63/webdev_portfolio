@@ -9,7 +9,7 @@ const ProjectsSelect = () => {
        pb-20 max-xmd:text-xl max-sm:mx-2 max-xsm:text-lg max-xsm:pb-14"
       id="projectsselect"
     >
-      <div className="absolute w-[190px] -top-4 left-1/2 -translate-x-1/2 text-xl bg-[#ff7000] text-[#1d0431] px-6 py-1 rounded-full shadow-[0_0_30px_#ff7000]">
+      <div className="absolute min-w-[190px] -top-4 left-1/2 -translate-x-1/2 text-xl bg-[#ff7000] text-[#1d0431] px-6 py-1 rounded-full shadow-[0_0_30px_#ff7000]">
         Selected Projects
       </div>
       <div className="grid grid-cols-3 mt-22 w-full gap-20 max-md:grid-cols-2 max-xsm:gap-10 max-xsm:mt-20 max-xxsm:grid-cols-1 px-8">
