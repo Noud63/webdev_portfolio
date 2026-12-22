@@ -103,7 +103,7 @@ function ProjectPage() {
             <div
               key={index}
               className="overflow-hidden cursor-pointer rounded-lg w-fit"
-              onClick={() => openLightbox(`${import.meta.env.BASE_URL}${image.replace(/^\//, '')}`)}
+              onClick={() => openLightbox(image)}
             >
               <img
                 src={`${import.meta.env.BASE_URL}${image.replace(/^\//, '')}`}
