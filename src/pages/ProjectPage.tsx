@@ -45,7 +45,7 @@ function ProjectPage() {
         aria-hidden="true"
       />
       <div className="h-auto relative mx-auto px-4 sm:px-6 lg:px-8 border mt-14 rounded-4xl pb-0 max-xsm:px-2 max-xsm:border-none pb-20">
-        <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#ff7000] text-center min-w-[190px] py-1 text-[#1d0431] px-6 text-xl rounded-full shadow-[0_0_30px_#ff7000] max-xmd:text-md">
+        <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#ff7000] text-center min-w-[190px] py-1 text-[#1d0431] px-6 text-xl rounded-full shadow-[0_0_30px_#ff7000] max-xmd:text-lg">
           Selected Project
         </div>
         <h1 className="flex flex-col text-xl font-semibold mt-12 max-xsm:pt-12">
@@ -118,7 +118,7 @@ function ProjectPage() {
           <Link
             to="/"
             className="absolute -bottom-5 left-1/2 -translate-x-1/2 bg-[#1a022b] w-[190px] flex justify-center inline-flex items-center 
-            px-6 py-2 border border-[#ff7000] text-base font-medium rounded-full"
+            px-6 py-2 border border-[#ff7000] text-lg font-medium rounded-full"
           >
             Back to Projects
           </Link>
