@@ -122,7 +122,7 @@ function ProjectPage() {
         <section className="text-xl font-semibold mt-6 w-fit border-b">
           Screens:
         </section>
-        <div className="grid grid-cols-4 mt-6 gap-[5%] max-xmd:grid-cols-2 max-w-full overflow-hidden">
+        <div className="grid grid-cols-4 mt-6 gap-[5%] max-xmd:grid-cols-2 max-w-full">
           {project.images.map((image, index) => (
             <div
               key={index}

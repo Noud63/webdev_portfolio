@@ -26,10 +26,7 @@ const LightBoxComponent: React.FC<LightBoxComponentProps> = ({
       styles={{
         container:{'--yarl__color_backdrop': "rgba(0, 0, 0, .7)"},
       }}
-      render={{
-    buttonPrev: slides.length <= 1 ? () => null : undefined,
-    buttonNext: slides.length <= 1 ? () => null : undefined,
-  }}
+      
     />
   );
 };

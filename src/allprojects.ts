@@ -45,7 +45,12 @@ export const allProjects: Project[] = [
     id: "artinamsterdam",
     name: "Art in Amsterdam",
     thumb: "/images/artinamsterdam.png",
-    images: ["/images/screens/artinamsterdam.png", "/images/screens/artinamsterdam_mobile.png", "/images/screens/artinamsterdam_mobile_2.png", "/images/screens/artinamsterdam_1.png"],
+    images: [
+      "/images/screens/artinamsterdam.png",
+      "/images/screens/artinamsterdam_mobile.png",
+      "/images/screens/artinamsterdam_mobile_2.png",
+      "/images/screens/artinamsterdam_1.png",
+    ],
     title: "Art in Amsterdam",
     description: [
       {
@@ -53,7 +58,16 @@ export const allProjects: Project[] = [
         alinea1: "",
       },
     ],
-    stack: ["Nextjs", "React", "Tailwind", "MongoDB", "OAuth 2.0", "NextAuth", "Leaflet", "Cloudinary"],
+    stack: [
+      "Nextjs",
+      "React",
+      "Tailwind",
+      "MongoDB",
+      "OAuth 2.0",
+      "NextAuth",
+      "Leaflet",
+      "Cloudinary",
+    ],
     features: [
       {
         header: "",
@@ -67,7 +81,12 @@ export const allProjects: Project[] = [
     id: "realestateagent",
     name: "Real Estate Agent",
     thumb: "/images/elliecastelli.png",
-    images: ["/images/screens/elliecastelli.png", "/images/screens/elliecastelli_1.png", "/images/screens/elliecastelli_mobile.png", "/images/screens/elliecastelli_mobile_1.png"],
+    images: [
+      "/images/screens/elliecastelli.png",
+      "/images/screens/elliecastelli_1.png",
+      "/images/screens/elliecastelli_mobile.png",
+      "/images/screens/elliecastelli_mobile_1.png",
+    ],
     title: "Real Estate Agent",
     description: [
       {
@@ -89,7 +108,10 @@ export const allProjects: Project[] = [
     id: "eredivisie",
     name: "KNVB Eredivisie",
     thumb: "/images/eredivisie.png",
-    images: ["/images/screens/eredivisie.png", "/images/screens/eredivisie_mobile.png"],
+    images: [
+      "/images/screens/eredivisie.png",
+      "/images/screens/eredivisie_mobile.png",
+    ],
     title: "KNVB Eredivisie",
     description: [
       {
