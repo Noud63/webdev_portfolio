@@ -7,7 +7,7 @@ const Header = () => {
           <span className="xmd:hidden">NOUD VAN DUN</span>
         </span>
         <div className="flex text-lg text-[#ff7000] tracking-wide max-md:flex-col max-xmd:text-center max-sm:mt-4 px-1">
-          <span className="tracking-widest">I built modern, scalable, UX-friendly web applications. Turning complex ideas into clean, intuitive and high-performing experiences.</span>
+          <span className="tracking-widest italic">"I built modern, scalable, UX-friendly web applications. Turning complex ideas into clean, intuitive and high-performing experiences."</span>
         </div>
       </div>
     </header>
