@@ -122,17 +122,17 @@ function ProjectPage() {
         <section className="text-xl font-semibold mt-6 w-fit border-b">
           Screens:
         </section>
-        <div className="grid grid-cols-4 mt-6 gap-[5%] max-xmd:grid-cols-2">
+        <div className="grid grid-cols-4 mt-6 gap-[5%] max-xmd:grid-cols-2 max-w-full overflow-hidden">
           {project.images.map((image, index) => (
             <div
               key={index}
-              className="overflow-hidden cursor-pointer rounded-lg w-fit"
+              className="overflow-hidden cursor-pointer rounded-lg w-full"
               onClick={() => openLightbox(image)}
             >
               <img
                 src={`${import.meta.env.BASE_URL}${image.replace(/^\//, "")}`}
                 alt={`${project.title} screenshot ${index + 1}`}
-                className="h-full"
+                className="w-full h-auto object-contain"
               />
             </div>
           ))}
