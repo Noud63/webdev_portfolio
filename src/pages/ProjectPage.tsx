@@ -46,7 +46,7 @@ function ProjectPage() {
         className="fixed inset-0 bg-[url(/images/raster_2.png)] bg-cover opacity-20 bg-no-repeat pointer-events-none"
         aria-hidden="true"
       />
-      <div className="h-auto relative mx-auto px-6 border mt-14 rounded-4xl pb-0 max-xsm:px-4 pb-20">
+      <div className="h-auto relative mx-auto px-6 border-t border-b mt-14  pb-0 max-xsm:px-4 pb-20">
         <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#ff7000] text-center min-w-[190px] py-1 text-[#1d0431] px-6 text-xl rounded-full shadow-[0_0_30px_#ff7000] max-xmd:text-lg">
           Selected Project
         </div>
@@ -55,11 +55,11 @@ function ProjectPage() {
           {project.description.map((desc, index) => (
             <div key={index}>
               <h1 className="flex flex-col text-xl font-semibold mt-10 mb-4">
-                <span className="border-b w-fit">Name: </span>
+                <span className="border-b w-fit mb-2">Name: </span>
                 <span>{project.title.toUpperCase()}</span>
               </h1>
               <h2 className="flex flex-col">
-                <span className="text-xl font-semibold w-fit border-b">
+                <span className="text-xl font-semibold w-fit border-b mb-1">
                   Description:{" "}
                 </span>
                 <span className="text-lg">{desc.header}</span>
@@ -71,7 +71,7 @@ function ProjectPage() {
         </section>
 
         <section className="mt-6">
-          <header className="text-xl font-semibold pr-2 w-fit border-b">
+          <header className="text-xl font-semibold pr-2 w-fit border-b mb-1">
             Stack:
           </header>
           <div className="flex flex-wrap">
@@ -85,11 +85,11 @@ function ProjectPage() {
         </section>
 
         <section className="flex flex-col mt-6">
-          <span className="text-xl font-semibold pr-2 w-fit border-b">
+          <span className="text-xl font-semibold pr-2 w-fit border-b mb-1">
             Features:
           </span>
           {project.features.map((feature, index) => (
-            <div key={index} className="mt-2">
+            <div key={index} >
               <h3 className="text-lg font-medium">{feature.header}</h3>
               {feature.alinea1 && (
                 <p className="text-lg mt-1">{feature.alinea1}</p>
@@ -102,7 +102,7 @@ function ProjectPage() {
         </section>
 
         <section className="flex flex-col mt-6">
-          <span className="text-xl font-semibold pr-2 w-fit border-b">
+          <span className="text-xl font-semibold pr-2 w-fit border-b mb-1">
             Demo:
           </span>
           {project.demo ? (
@@ -138,7 +138,7 @@ function ProjectPage() {
           ))}
         </div>
 
-        <div className=" mt-16 w-full justify-center text-center">
+        <div className=" mt-4 w-full justify-center text-center">
           <Link
             to="/"
             className="absolute -bottom-5 left-1/2 -translate-x-1/2 bg-[#1a022b] w-[190px] flex justify-center inline-flex items-center 
