@@ -22,7 +22,9 @@ function ProjectPage() {
   }
 
   const [lightboxOpen, setLightboxOpen] = useState(false);
-  const [selectedImageIndex, setSelectedImageIndex] = useState<number | null>(null);
+  const [selectedImageIndex, setSelectedImageIndex] = useState<number | null>(
+    null,
+  );
 
   const openLightbox = (image: string) => {
     // Find the index of the clicked image in the project's images array
@@ -44,20 +46,22 @@ function ProjectPage() {
         className="fixed inset-0 bg-[url(/images/raster_2.png)] bg-cover opacity-20 bg-no-repeat pointer-events-none"
         aria-hidden="true"
       />
-      <div className="h-auto relative mx-auto px-4 sm:px-6 lg:px-8 border mt-14 rounded-4xl pb-0 max-xsm:px-2 max-xsm:border-none pb-20">
+      <div className="h-auto relative mx-auto px-6 border mt-14 rounded-4xl pb-0 max-xsm:px-4 pb-20">
         <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#ff7000] text-center min-w-[190px] py-1 text-[#1d0431] px-6 text-xl rounded-full shadow-[0_0_30px_#ff7000] max-xmd:text-lg">
           Selected Project
         </div>
-        <h1 className="flex flex-col text-xl font-semibold mt-12 max-xsm:pt-12">
-          <span className="border-b w-fit">Name: </span>
-          <span>{project.title.toUpperCase()}</span>
-        </h1>
 
-        <section className="mt-6">
+        <section>
           {project.description.map((desc, index) => (
             <div key={index}>
+              <h1 className="flex flex-col text-xl font-semibold mt-10 mb-4">
+                <span className="border-b w-fit">Name: </span>
+                <span>{project.title.toUpperCase()}</span>
+              </h1>
               <h2 className="flex flex-col">
-                <span className="text-xl font-semibold w-fit border-b">Description: </span>
+                <span className="text-xl font-semibold w-fit border-b">
+                  Description:{" "}
+                </span>
                 <span className="text-lg">{desc.header}</span>
               </h2>
               <p className="text-lg whitespace-pre-line">{desc.alinea1}</p>
@@ -67,29 +71,47 @@ function ProjectPage() {
         </section>
 
         <section className="mt-6">
-          <header className="text-xl font-semibold pr-2 w-fit border-b">Stack:</header>
+          <header className="text-xl font-semibold pr-2 w-fit border-b">
+            Stack:
+          </header>
           <div className="flex flex-wrap">
             {project?.stack.map((tool, index) => (
-              <span key={index} className="text-lg pr-2">{tool}{index < project.stack.length - 1 ? ',' : ''}</span>
+              <span key={index} className="text-lg pr-2">
+                {tool}
+                {index < project.stack.length - 1 ? "," : ""}
+              </span>
             ))}
           </div>
         </section>
 
         <section className="flex flex-col mt-6">
-          <span className="text-xl font-semibold pr-2 w-fit border-b">Features:</span>
+          <span className="text-xl font-semibold pr-2 w-fit border-b">
+            Features:
+          </span>
           {project.features.map((feature, index) => (
             <div key={index} className="mt-2">
               <h3 className="text-lg font-medium">{feature.header}</h3>
-              {feature.alinea1 && <p className="text-lg mt-1">{feature.alinea1}</p>}
-              {feature.alinea2 && <p className="text-lg mt-1">{feature.alinea2}</p>}
+              {feature.alinea1 && (
+                <p className="text-lg mt-1">{feature.alinea1}</p>
+              )}
+              {feature.alinea2 && (
+                <p className="text-lg mt-1">{feature.alinea2}</p>
+              )}
             </div>
           ))}
         </section>
 
         <section className="flex flex-col mt-6">
-          <span className="text-xl font-semibold pr-2 w-fit border-b">Demo:</span>
+          <span className="text-xl font-semibold pr-2 w-fit border-b">
+            Demo:
+          </span>
           {project.demo ? (
-            <a href={project.demo} target="_blank" rel="noopener noreferrer" className="text-lg pr-2 text-[#ff7000] hover:underline">
+            <a
+              href={project.demo}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-lg pr-2 text-[#ff7000] hover:underline"
+            >
               {project.demo}
             </a>
           ) : (
@@ -97,7 +119,9 @@ function ProjectPage() {
           )}
         </section>
 
-        <section className="text-xl font-semibold mt-6 w-fit border-b">Screens:</section>
+        <section className="text-xl font-semibold mt-6 w-fit border-b">
+          Screens:
+        </section>
         <div className="grid grid-cols-4 mt-6 gap-[5%] max-xmd:grid-cols-2">
           {project.images.map((image, index) => (
             <div
@@ -106,7 +130,7 @@ function ProjectPage() {
               onClick={() => openLightbox(image)}
             >
               <img
-                src={`${import.meta.env.BASE_URL}${image.replace(/^\//, '')}`}
+                src={`${import.meta.env.BASE_URL}${image.replace(/^\//, "")}`}
                 alt={`${project.title} screenshot ${index + 1}`}
                 className="h-full"
               />

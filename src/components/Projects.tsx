@@ -2,13 +2,13 @@ const Projects = () => {
   return (
     <div className="relative flex mt-12 text-[#ff7000] flex-col min-h-[600px] border border-[#ff7000] rounded-4xl w-full max-w-[100%] max-xlg:max-w-[50%] max-sm:max-w-[100%]">
       <div
-        className="absolute w-[190px] -top-4 left-1/2 -translate-x-1/2 text-center text-xl bg-[#ff7000] 
-      text-[#1d0431] px-6 py-1 rounded-full shadow-[0_0_30px_#ff7000] max-xlg:px-10 max-xlg:w-[140px]"
+        className="absolute w-[190px] -top-4 left-1/2 -translate-x-1/2 text-center text-xl bg-[#ff7000]
+      text-[#1d0431] px-6 py-1 rounded-full shadow-[0_0_30px_#ff7000] max-xlg:px-10 max-xlg:w-[140px] z-[999]"
       >
         <span className="max-xlg:hidden">Projects</span> Pool
       </div>
 
-      <div className="relative flex items-center max-xlg:text-[12px] min-h-[600px]">
+      <div className="relative flex items-center max-xlg:text-[12px] min-h-[600px] overflow-hidden">
         <div className="flex items-center justify-center text-lg w-full h-full rounded-xl">
           <a
             href="#projectsselect"
