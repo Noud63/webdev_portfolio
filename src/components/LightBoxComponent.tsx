@@ -27,7 +27,6 @@ const LightBoxComponent: React.FC<LightBoxComponentProps> = ({
         container:{'--yarl__color_backdrop': "rgba(0, 0, 0, .7)"},
         slide: {
           // Ensure images fit within the viewport
-          maxHeight: '90vh',
           maxWidth: '90vw',
           objectFit: 'contain'
         }
