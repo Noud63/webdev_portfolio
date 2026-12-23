@@ -4,6 +4,7 @@ import type { Project } from "../types/projects.types";
 import { Link } from "react-router-dom";
 import { useState } from "react";
 import LightBoxComponent from "../components/LightBoxComponent";
+import "yet-another-react-lightbox/styles.css";
 
 function ProjectPage() {
   const { id } = useParams<{ id: string }>();
