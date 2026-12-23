@@ -17,7 +17,7 @@ const Projects = () => {
             Take a Dip
           </a>
         </div>
-        <div className="absolute whitespace-nowrap text-xl animate-[float-around_12s_ease-in-out_infinite] [animation-delay:-2s] [animation-direction:reverse] ">
+        <div className="absolute whitespace-nowrap text-xl animate-[float-around_12s_ease-in-out_infinite] [animation-delay:-2s] [animation-direction:reverse]">
           Staatsliedenbuurt
         </div>
         <div className="absolute opacity-80  whitespace-nowrap animate-[float-around_14s_ease-in-out_infinite]">

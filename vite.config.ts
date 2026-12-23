@@ -1,22 +1,26 @@
+
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import tailwindcss from '@tailwindcss/vite' // new line added
+import tailwindcss from '@tailwindcss/vite'
 import { copyFileSync } from 'node:fs'
 
-export default defineConfig(({ command }) => ({
+export default defineConfig(({ mode }) => ({
   plugins: [
     react(),
     tailwindcss(),
+
+    // GitHub Pages SPA fallback
     {
-      name: 'github-pages-spa-fallback',
+      name: 'github-pages-fallback',
       closeBundle() {
-        if (command === 'build') {
+        if (mode === 'github-pages') {
           copyFileSync('dist/index.html', 'dist/404.html')
         }
       },
-    }
+    },
   ],
-  base: command === 'serve'
-    ? '/'
-    : '/webdev_portfolio/',
+
+  base: mode === 'github-pages'
+    ? '/webdev_portfolio/'
+    : '/',
 }))

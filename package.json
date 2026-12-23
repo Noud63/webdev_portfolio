@@ -4,9 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+   "dev": "vite",
     "build": "tsc -b && vite build",
-    "lint": "eslint .",
+    "build:github": "tsc -b && vite build --mode github-pages",
+    "build:vercel": "tsc -b && vite build --mode vercel",
     "preview": "vite preview"
   },
   "dependencies": {
