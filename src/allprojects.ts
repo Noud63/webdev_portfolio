@@ -6,9 +6,9 @@ export const allProjects: Project[] = [
     thumb: "/images/staatslieden.png",
     images: [
       "/images/screens/staatslieden.png",
+      "/images/screens/staatslieden_2.png",
       "/images/screens/staatslieden_mobile_1.png",
       "/images/screens/staatslieden_mobile_2.png",
-      "/images/screens/staatslieden_2.png",
     ],
     title: "Staatslieden",
     description: [
@@ -17,19 +17,11 @@ export const allProjects: Project[] = [
           "A Next.js application dedicated to De Staatsliedenbuurt, a neighbourhood in the western part of Amsterdam.",
         alinea1:
           "Staatsliedenbuurt Amsterdam is a comprehensive, bilingual web application dedicated to the Staatsliedenbuurt neighbourhood in Amsterdam-West.\nThe platform brings together local information, community interaction, neighbourhood history, demographics, news, cultural activities and practical services in one central digital environment.",
-        alinea2: "",
+      
       },
     ],
     stack: [
-      "Next.js",
-      "React",
-      "Tailwind",
-      "NextAuth.js",
-      "OAuth 2.0",
-      "Next-intl",
-      "Cloudinary",
-      "MongoDB",
-      "SWR",
+      
     ],
     features: [
       {
