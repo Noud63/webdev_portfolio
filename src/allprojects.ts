@@ -6,7 +6,7 @@ export const allProjects: Project[] = [
     name: "Staatslieden",
     thumb: "/images/staatslieden.png",
     images: [
-      "/images/screens/staatslieden.png",
+"/images/screens/artinamsterdam.png",
       "/images/screens/staatslieden_mobile_2.png",
       "/images/screens/staatslieden_mobile_3.png",
       "/images/screens/staatslieden_2.png",
@@ -47,10 +47,10 @@ export const allProjects: Project[] = [
     name: "Art in Amsterdam",
     thumb: "/images/artinamsterdam.png",
     images: [
-      "/images/screens/staatslieden.png",
-      "/images/screens/staatslieden_mobile_2.png",
-      "/images/screens/staatslieden_mobile_3.png",
-      "/images/screens/staatslieden_2.png",
+      "/images/screens/artinamsterdam.png",
+      "/images/screens/artinamsterdam_mobile.png",
+      "/images/screens/artinamsterdam_mobile_2.png",
+      "/images/screens/artinamsterdam_1.png",
     ],
     title: "Art in Amsterdam",
     description: [
