@@ -3,7 +3,6 @@ import type { Project } from "./types/projects.types";
 export const allProjects: Project[] = [
   {
     id: "staatslieden",
-    name: "Staatslieden",
     thumb: "/images/staatslieden.png",
     images: [
       "/images/screens/staatslieden.png",
@@ -43,7 +42,6 @@ export const allProjects: Project[] = [
   },
   {
     id: "artinamsterdam",
-    name: "Art in Amsterdam",
     thumb: "/images/artinamsterdam.png",
     images: [
       "/images/screens/artinamsterdam.png",
@@ -79,7 +77,6 @@ export const allProjects: Project[] = [
   },
   {
     id: "realestateagent",
-    name: "Real Estate Agent",
     thumb: "/images/elliecastelli.png",
     images: [
       "/images/screens/elliecastelli.png",
@@ -106,7 +103,6 @@ export const allProjects: Project[] = [
   },
   {
     id: "eredivisie",
-    name: "KNVB Eredivisie",
     thumb: "/images/eredivisie.png",
     images: [
       "/images/screens/eredivisie.png",
@@ -131,7 +127,6 @@ export const allProjects: Project[] = [
   },
   {
     id: "searchrecipes",
-    name: "Search Recipes",
     thumb: "/images/recipes.png",
     images: ["/images/recipes_2.png"],
     title: "Search Recipes",
@@ -154,7 +149,6 @@ export const allProjects: Project[] = [
   },
   {
     id: "noudvandun",
-    name: "Art",
     thumb: "/images/noudvandun.png",
     images: ["/images/noudvandun_2.png"],
     title: "Noud van Dun",

@@ -12,7 +12,6 @@ export interface Features {
 
 export interface Project {
   id: string;
-  name: string;
   thumb: string;
   description: Description[];
   images: string[];

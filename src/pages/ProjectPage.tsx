@@ -63,7 +63,7 @@ function ProjectPage() {
           {project.description.map((desc, index) => (
             <div key={index}>
               <h1 className="flex flex-col text-xl font-semibold mt-10 mb-4">
-                <span className="border-b w-fit mb-2">Name: </span>
+                <span className="border-b w-fit mb-2">Title: </span>
                 <span>{project.title.toUpperCase()}</span>
               </h1>
               <h2 className="flex flex-col">
@@ -131,7 +131,7 @@ function ProjectPage() {
           Screens:
         </section>
         <div className="grid grid-cols-4 mt-6 gap-[5%] max-xmd:grid-cols-2 max-w-full">
-          {project.images.map((image, index) => (
+          {project.images.map((image) => (
             <div
               key={image}
               className="overflow-hidden cursor-pointer rounded-lg w-full"
@@ -139,7 +139,7 @@ function ProjectPage() {
             >
               <img
                 src={`${import.meta.env.BASE_URL}${image.replace(/^\//, "")}`}
-                alt={`${project.title} screenshot ${index + 1}`}
+                alt={project.title}
                 className="w-full h-auto object-contain"
               />
             </div>

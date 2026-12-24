@@ -20,7 +20,7 @@ const ProjectsSelect = () => {
                 alt=""
                 className="border-2 rounded-full w-[200px] shadow-[0_0_30px_#ff7000] max-xmd:w-[150px] max-xsm:w-[100px]"
               />
-              <div className="mt-8 max-xsm:mt-2">{project.name}</div>
+              <div className="mt-8 max-xsm:mt-2">{project.title}</div>
             </Link>
 
         ))}
