@@ -4,13 +4,14 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-   "dev": "vite",
+    "dev": "vite",
     "build": "tsc -b && vite build",
     "build:github": "tsc -b && vite build --mode github-pages",
     "build:vercel": "tsc -b && vite build --mode vercel",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@imagemagick/magick-wasm": "^0.0.47",
     "@tailwindcss/vite": "^4.3.5",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
