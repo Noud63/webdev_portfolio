@@ -17,6 +17,13 @@ html {
   scroll-behavior: smooth;
 }
 
+.yarl__slide_image {
+  max-width: 95vw !important;
+  max-height: 90dvh !important;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
 
 @keyframes float-around {
   0%, 100% {
