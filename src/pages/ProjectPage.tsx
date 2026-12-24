@@ -27,7 +27,12 @@ function ProjectPage() {
     );
   }
 
-  
+  console.log({
+  projectId: project.id,
+  projectTitle: project.title,
+  images: project.images,
+  imageCount: project.images.length,
+});
 
   const openLightbox = (image: string) => {
     // Find the index of the clicked image in the project's images array
