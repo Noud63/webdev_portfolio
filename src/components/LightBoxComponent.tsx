@@ -28,12 +28,7 @@ const LightBoxComponent: React.FC<LightBoxComponentProps> = ({
       }}
       carousel={{
     imageFit: "contain",
-    imageProps: {
-      style: {
-        maxWidth: "100%",
-        maxHeight: "100%",
-      },
-    },
+    finite: true,
   }}
     />
   );

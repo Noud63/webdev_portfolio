@@ -9,6 +9,11 @@ import "yet-another-react-lightbox/styles.css";
 function ProjectPage() {
   const { id } = useParams<{ id: string }>();
 
+  const [lightboxOpen, setLightboxOpen] = useState(false);
+  const [selectedImageIndex, setSelectedImageIndex] = useState<number | null>(
+    null,
+  );
+
   // Find the project by ID
   const project: Project | undefined = allProjects.find(
     (project) => project.id === id,
@@ -22,10 +27,7 @@ function ProjectPage() {
     );
   }
 
-  const [lightboxOpen, setLightboxOpen] = useState(false);
-  const [selectedImageIndex, setSelectedImageIndex] = useState<number | null>(
-    null,
-  );
+  
 
   const openLightbox = (image: string) => {
     // Find the index of the clicked image in the project's images array
