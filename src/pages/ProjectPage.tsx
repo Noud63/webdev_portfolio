@@ -128,7 +128,7 @@ function ProjectPage() {
         <div className="grid grid-cols-4 mt-6 gap-[5%] max-xmd:grid-cols-2 max-w-full">
           {project.images.map((image, index) => (
             <div
-              key={index}
+              key={image}
               className="overflow-hidden cursor-pointer rounded-lg w-full"
               onClick={() => openLightbox(image)}
             >
@@ -155,6 +155,7 @@ function ProjectPage() {
 
       {lightboxOpen && selectedImageIndex !== null && (
         <LightBoxComponent
+        key={project.id}
           images={project.images}
           currentIndex={selectedImageIndex}
           isOpen={lightboxOpen}

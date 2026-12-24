@@ -1,7 +1,46 @@
 import type { Project } from "./types/projects.types";
 
 export const allProjects: Project[] = [
-  
+  {
+    id: "staatslieden",
+    name: "Staatslieden",
+    thumb: "/images/staatslieden.png",
+    images: [
+      "/images/screens/staatslieden.png",
+      "/images/screens/staatslieden_2.png",
+      "/images/screens/staatslieden_mobile_2.png",
+      "/images/screens/staatslieden_mobile_3.png",
+    ],
+    title: "Staatslieden",
+    description: [
+      {
+        header:
+          "A Next.js application dedicated to De Staatsliedenbuurt, a neighbourhood in the western part of Amsterdam.",
+        alinea1:
+          "Staatsliedenbuurt Amsterdam is a comprehensive, bilingual web application dedicated to the Staatsliedenbuurt neighbourhood in Amsterdam-West.\nThe platform brings together local information, community interaction, neighbourhood history, demographics, news, cultural activities and practical services in one central digital environment.",
+        alinea2: "",
+      },
+    ],
+    stack: [
+      "Next.js",
+      "React",
+      "Tailwind",
+      "NextAuth.js",
+      "OAuth 2.0",
+      "Next-intl",
+      "Cloudinary",
+      "MongoDB",
+      "SWR",
+    ],
+    features: [
+      {
+        header: "A feature-rich, interactive neighbourhood web application",
+        alinea1: "",
+        alinea2: "",
+      },
+    ],
+    demo: "https://www.staatsliedenbuurtamsterdam.nl",
+  },
   {
     id: "artinamsterdam",
     name: "Art in Amsterdam",
@@ -37,47 +76,6 @@ export const allProjects: Project[] = [
       },
     ],
     demo: "https://artinamsterdam-nextjs.vercel.app/",
-  },
-  {
-    id: "staatslieden",
-    name: "Staatslieden",
-    thumb: "/images/staatslieden.png",
-    images: [
-      "/images/screens/staatslieden.png",
-      "/images/screens/staatslieden_mobile_2.png",
-      "/images/screens/staatslieden_mobile_3.png",
-      "/images/screens/staatslieden_2.png",
-      
-    ],
-    title: "Staatslieden",
-    description: [
-      {
-        header:
-          "A Next.js application dedicated to De Staatsliedenbuurt, a neighbourhood in the western part of Amsterdam.",
-        alinea1:
-          "Staatsliedenbuurt Amsterdam is a comprehensive, bilingual web application dedicated to the Staatsliedenbuurt neighbourhood in Amsterdam-West.\nThe platform brings together local information, community interaction, neighbourhood history, demographics, news, cultural activities and practical services in one central digital environment.",
-        alinea2: "",
-      },
-    ],
-    stack: [
-      "Next.js",
-      "React",
-      "Tailwind",
-      "NextAuth.js",
-      "OAuth 2.0",
-      "Next-intl",
-      "Cloudinary",
-      "MongoDB",
-      "SWR",
-    ],
-    features: [
-      {
-        header: "A feature-rich, interactive neighbourhood web application",
-        alinea1: "",
-        alinea2: "",
-      },
-    ],
-    demo: "https://www.staatsliedenbuurtamsterdam.nl",
   },
   {
     id: "realestateagent",
