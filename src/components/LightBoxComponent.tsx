@@ -16,7 +16,7 @@ const LightBoxComponent: React.FC<LightBoxComponentProps> = ({
   isOpen,
   onClose,
 }) => {
-  // Create slides array from images array
+
   const slides = images.map(image => ({ src: `${import.meta.env.BASE_URL}${image.replace(/^\//, '')}` }));
 
   return (
