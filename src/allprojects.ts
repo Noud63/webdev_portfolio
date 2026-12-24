@@ -1,44 +1,40 @@
 import type { Project } from "./types/projects.types";
 
 export const allProjects: Project[] = [
-  {
-    id: "staatslieden",
-    thumb: "/images/staatslieden.png",
+ {
+    id: "artamsterdam",
+    thumb: "/images/artinamsterdam.png",
     images: [
-      "/images/screens/staatslieden.png",
-      "/images/screens/staatslieden_2.png",
-      "/images/screens/staatslieden_mobile_1.png",
-      "/images/screens/staatslieden_mobile_2.png",
+      "/images/screens/artinamsterdam.png",
+      "/images/screens/artinamsterdam_mobile.png",
+      "/images/screens/artinamsterdam_mobile_2.png",
+      "/images/screens/artinamsterdam_1.png",
     ],
-    title: "Staatslieden",
+    title: "Art in Amsterdam",
     description: [
       {
-        header:
-          "A Next.js application dedicated to De Staatsliedenbuurt, a neighbourhood in the western part of Amsterdam.",
-        alinea1:
-          "Staatsliedenbuurt Amsterdam is a comprehensive, bilingual web application dedicated to the Staatsliedenbuurt neighbourhood in Amsterdam-West.\nThe platform brings together local information, community interaction, neighbourhood history, demographics, news, cultural activities and practical services in one central digital environment.",
-        alinea2: "",
+        header: "Art in Amsterdam is a Nextjs app router application.",
+        alinea1: "",
       },
     ],
     stack: [
-      "Next.js",
+      "Nextjs",
       "React",
       "Tailwind",
-      "NextAuth.js",
-      "OAuth 2.0",
-      "Next-intl",
-      "Cloudinary",
       "MongoDB",
-      "SWR",
+      "OAuth 2.0",
+      "NextAuth",
+      "Leaflet",
+      "Cloudinary",
     ],
     features: [
       {
-        header: "A feature-rich, interactive neighbourhood web application",
+        header: "",
         alinea1: "",
         alinea2: "",
       },
     ],
-    demo: "https://www.staatsliedenbuurtamsterdam.nl",
+    demo: "https://artinamsterdam-nextjs.vercel.app/",
   },
   {
     id: "artinamsterdam",
