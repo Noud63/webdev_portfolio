@@ -26,7 +26,15 @@ const LightBoxComponent: React.FC<LightBoxComponentProps> = ({
       styles={{
         container:{'--yarl__color_backdrop': "rgba(0, 0, 0, .7)"},
       }}
-      
+      carousel={{
+    imageProps: {
+      style: {
+        maxWidth: "100vw",
+        maxHeight: "100vh",
+        objectFit: "contain",
+      },
+    },
+  }}
     />
   );
 };
