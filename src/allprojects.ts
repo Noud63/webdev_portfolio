@@ -7,9 +7,10 @@ export const allProjects: Project[] = [
     thumb: "/images/staatslieden.png",
     images: [
       "/images/screens/staatslieden.png",
-      "/images/screens/staatslieden_2.png",
       "/images/screens/staatslieden_mobile_2.png",
       "/images/screens/staatslieden_mobile_3.png",
+      "/images/screens/staatslieden_2.png",
+      
     ],
     title: "Staatslieden",
     description: [
