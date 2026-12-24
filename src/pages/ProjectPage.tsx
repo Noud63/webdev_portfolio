@@ -44,7 +44,6 @@ function ProjectPage() {
   };
 
   return (
-    <>
     <div className="min-h-screen text-[#ff7000] px-6 max-xsm:px-2 mb-20 max-w-[1230px] mx-auto">
       <div
         className="fixed inset-0 bg-[url(/images/raster_2.png)] bg-cover opacity-20 bg-no-repeat pointer-events-none"
@@ -154,9 +153,7 @@ function ProjectPage() {
       </div>
       <ScrollRestoration />
 
-     
-    </div>
-     {lightboxOpen && selectedImageIndex !== null && (
+      {lightboxOpen && selectedImageIndex !== null && (
         <LightBoxComponent
           images={project.images}
           currentIndex={selectedImageIndex}
@@ -164,7 +161,7 @@ function ProjectPage() {
           onClose={closeLightbox}
         />
       )}
-      </>
+    </div>
   );
 }
 
