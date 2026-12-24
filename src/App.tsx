@@ -4,6 +4,7 @@ import Projects from "./components/Projects";
 import Arrow_right from "./components/ArrowRight";
 import ProjectsSelect from "./components/ProjectsSelect";
 import ContactAndLinks from "./components/ContactAndLinks";
+import "yet-another-react-lightbox/styles.css";
 
 function App() {
   return (
