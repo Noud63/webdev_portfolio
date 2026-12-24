@@ -26,10 +26,6 @@ const LightBoxComponent: React.FC<LightBoxComponentProps> = ({
       styles={{
         container:{'--yarl__color_backdrop': "rgba(0, 0, 0, .7)"},
       }}
-      carousel={{
-    imageFit: "contain",
-    finite: true,
-  }}
     />
   );
 };
