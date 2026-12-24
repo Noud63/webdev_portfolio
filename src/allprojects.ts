@@ -5,10 +5,10 @@ export const allProjects: Project[] = [
     id: "staatslieden",
     thumb: "/images/staatslieden.png",
     images: [
-      "/images/screens/artinamsterdam.png",
-      "/images/screens/artinamsterdam_mobile.png",
-      "/images/screens/artinamsterdam_mobile_2.png",
-      "/images/screens/artinamsterdam_1.png",
+      "/images/screens/staatslieden.png",
+      "/images/screens/staatslieden_mobile_1.png",
+      "/images/screens/staatslieden_mobile_2.png",
+      "/images/screens/staatslieden_2.png",
     ],
     title: "Staatslieden",
     description: [
