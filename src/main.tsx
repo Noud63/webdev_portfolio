@@ -1,7 +1,6 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
-import "yet-another-react-lightbox/styles.css";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import ProjectPage from "./pages/ProjectPage.tsx";
 import App from "./App.tsx";
