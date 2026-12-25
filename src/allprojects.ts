@@ -73,7 +73,7 @@ export const allProjects: Project[] = [
         alinea2: "",
       },
     ],
-    demo: "https://artinamsterdam-nextjs.vercel.app/",
+    demo: "https://artinamsterdam-nextjs.vercel.app",
   },
   {
     id: "realestateagent",
@@ -123,7 +123,7 @@ export const allProjects: Project[] = [
         alinea2: "",
       },
     ],
-    demo: "",
+    demo: "https://dutchfootballleague.vercel.app",
   },
   {
     id: "searchrecipes",
@@ -163,6 +163,6 @@ export const allProjects: Project[] = [
         alinea2: "",
       },
     ],
-    demo: "",
+    demo: "https://www.noudvandun.nl",
   },
 ];
