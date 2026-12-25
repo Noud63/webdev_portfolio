@@ -15,7 +15,9 @@ export const allProjects: Project[] = [
       {
         header:
           "A Next.js application dedicated to De Staatsliedenbuurt, a neighbourhood in the western part of Amsterdam.",
-        
+        alinea1:
+          "Staatsliedenbuurt Amsterdam is a comprehensive, bilingual web application dedicated to the Staatsliedenbuurt neighbourhood in Amsterdam-West.\nThe platform brings together local information, community interaction, neighbourhood history, demographics, news, cultural activities and practical services in one central digital environment.",
+        alinea2: "",
       },
     ],
     stack: [
@@ -36,7 +38,7 @@ export const allProjects: Project[] = [
         alinea2: "",
       },
     ],
-    demo: "https://www.staatsliedenbuurtamsterdam.nl",
+    demo: "https://shorturl.at/hpxuM",
   },
   {
     id: "artinamsterdam",
