@@ -5,9 +5,9 @@ const ProjectsSelect = () => {
 
   return (
     <div
-      className="relative flex text-xl h-auto text-[#ff7000] mx-6 border border-[#ff7000] mb-18 rounded-4xl mt-6
+      className="relative flex text-xl h-auto text-[#ff7000] mx-6 border border-[#ff7000] mb-18 rounded-4xl
        pb-20 max-xmd:text-xl max-sm:mx-2 max-xsm:text-lg max-xsm:pb-14"
-      id="projectsselect"
+      
     >
       <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#ff7000] text-center min-w-[200px] py-1 text-[#1d0431] px-6 text-xl rounded-full shadow-[0_0_30px_#ff7000] max-xmd:text-lg">
         Selected Projects
