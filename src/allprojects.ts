@@ -87,11 +87,11 @@ export const allProjects: Project[] = [
     title: "Real Estate Agent",
     description: [
       {
-        header: "Real Estate Agent is a React/Redux Toolkit application.",
+        header: "Real Estate Agent is a React application.",
         alinea1: "",
       },
     ],
-    stack: ["React", "Redux Toolkit", "Sass", "Express", "Stripe"],
+    stack: ["React", "Redux Toolkit", "Sass", "Express(Node.js)", "Stripe"],
     features: [
       {
         header: "",
@@ -106,7 +106,9 @@ export const allProjects: Project[] = [
     thumb: "/images/eredivisie.png",
     images: [
       "/images/screens/eredivisie.png",
+      "/images/screens/eredivisie_1.png",
       "/images/screens/eredivisie_mobile.png",
+      "/images/screens/eredivisie_mobile_1.png",
     ],
     title: "KNVB Eredivisie",
     description: [
@@ -128,7 +130,7 @@ export const allProjects: Project[] = [
   {
     id: "searchrecipes",
     thumb: "/images/recipes.png",
-    images: ["/images/recipes_2.png"],
+    images: ["/images/screens/recipes.png", "/images/screens/recipes_1.png"],
     title: "Search Recipes",
     description: [
       {
@@ -137,7 +139,7 @@ export const allProjects: Project[] = [
         alinea1: "",
       },
     ],
-    stack: [""],
+    stack: ["Javascript ES6 modules", "CSS", "Webpack"],
     features: [
       {
         header: "",
@@ -150,12 +152,12 @@ export const allProjects: Project[] = [
   {
     id: "noudvandun",
     thumb: "/images/noudvandun.png",
-    images: ["/images/noudvandun_2.png"],
+    images: ["/images/screens/noudvandun.png", "/images/screens/noudvandun_1.png", "/images/screens/noudvandun_mobile.png", "/images/screens/noudvandun_mobile_1.png"],
     title: "Noud van Dun",
     description: [
-      { header: "Noud van Dun is a React application.", alinea1: "" },
+      { header: "Noud van Dun is a React application showcasing artworks created by the author, along with additional features.", alinea1: "" },
     ],
-    stack: [""],
+    stack: ["React + Vite", "Tailwind"],
     features: [
       {
         header: "",
