@@ -18,5 +18,6 @@ export interface Project {
   title: string;
   features: Features[]
   stack: string[];
+  code: string;
   demo: string;
 }

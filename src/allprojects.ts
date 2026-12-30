@@ -39,6 +39,7 @@ export const allProjects: Project[] = [
       },
     ],
     demo: "https://shorturl.at/hpxuM",
+    code: "https://github.com/Noud63/staatsliedenbuurt_amsterdam"
   },
   {
     id: "artinamsterdam",
@@ -74,6 +75,7 @@ export const allProjects: Project[] = [
       },
     ],
     demo: "https://artinamsterdam-nextjs.vercel.app",
+    code: "https://github.com/Noud63/artinamsterdam_nextjs"
   },
   {
     id: "realestateagent",
@@ -100,6 +102,7 @@ export const allProjects: Project[] = [
       },
     ],
     demo: "",
+    code: "https://github.com/Noud63/real-estate-agent"
   },
   {
     id: "eredivisie",
@@ -126,11 +129,12 @@ export const allProjects: Project[] = [
       },
     ],
     demo: "https://dutchfootballleague.vercel.app",
+    code: "https://github.com/Noud63/dutchfootballleague"
   },
   {
     id: "searchrecipes",
     thumb: "/images/recipes.png",
-    images: ["/images/screens/recipes.png", "/images/screens/recipes_1.png"],
+    images: ["/images/screens/foodfreak.png", "/images/screens/foodfreak_1.png", "/images/screens/foodfreak_mobile.png", "/images/screens/foodfreak_mobile_1.png"],
     title: "Search Recipes",
     description: [
       {
@@ -148,6 +152,7 @@ export const allProjects: Project[] = [
       },
     ],
     demo: "",
+    code: "https://github.com/Noud63/food_freak"
   },
   {
     id: "noudvandun",
@@ -166,5 +171,6 @@ export const allProjects: Project[] = [
       },
     ],
     demo: "https://www.noudvandun.nl",
+    code: "https://github.com/Noud63/mywebsite"
   },
 ];

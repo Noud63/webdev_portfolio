@@ -28,11 +28,11 @@ function ProjectPage() {
   }
 
   console.log({
-  projectId: project.id,
-  projectTitle: project.title,
-  images: project.images,
-  imageCount: project.images.length,
-});
+    projectId: project.id,
+    projectTitle: project.title,
+    images: project.images,
+    imageCount: project.images.length,
+  });
 
   const openLightbox = (image: string) => {
     // Find the index of the clicked image in the project's images array
@@ -97,7 +97,7 @@ function ProjectPage() {
             Features:
           </span>
           {project.features.map((feature, index) => (
-            <div key={index} >
+            <div key={index}>
               <h3 className="text-lg font-medium">{feature.header}</h3>
               {feature.alinea1 && (
                 <p className="text-lg mt-1">{feature.alinea1}</p>
@@ -120,10 +120,28 @@ function ProjectPage() {
               rel="noopener noreferrer"
               className="text-lg pr-2 text-[#ff7000] hover:underline"
             >
-              {project.demo}
+              View demo here.
             </a>
           ) : (
             <span className="text-lg pr-2">No demo available</span>
+          )}
+        </section>
+
+        <section className="flex flex-col mt-6">
+          <span className="text-xl font-semibold pr-2 w-fit border-b mb-1">
+            Code:
+          </span>
+          {project.code ? (
+            <a
+              href={project.code}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-lg pr-2 text-[#ff7000] hover:underline flex flex-wrap"
+            >
+              View code here.
+            </a>
+          ) : (
+            <span className="text-lg pr-2">No code available</span>
           )}
         </section>
 
@@ -140,7 +158,7 @@ function ProjectPage() {
               <img
                 src={`${import.meta.env.BASE_URL}${image.replace(/^\//, "")}`}
                 alt={project.title}
-                className="w-full h-auto object-contain"
+                className="w-full max-h-[136px] object-contain"
               />
             </div>
           ))}
@@ -160,7 +178,7 @@ function ProjectPage() {
 
       {lightboxOpen && selectedImageIndex !== null && (
         <LightBoxComponent
-        key={project.id}
+          key={project.id}
           images={project.images}
           currentIndex={selectedImageIndex}
           isOpen={lightboxOpen}
