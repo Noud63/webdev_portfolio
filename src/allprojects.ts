@@ -135,15 +135,15 @@ export const allProjects: Project[] = [
     id: "searchrecipes",
     thumb: "/images/recipes.png",
     images: ["/images/screens/foodfreak.png", "/images/screens/foodfreak_1.png", "/images/screens/foodfreak_mobile.png", "/images/screens/foodfreak_mobile_1.png"],
-    title: "Search Recipes",
+    title: "Food Freak",
     description: [
       {
         header:
-          "Search Recipes is a Vanilla JavaScript ES6 modules application.",
+          "Food Freak is a Vanilla JavaScript ES6 modules application.",
         alinea1: "",
       },
     ],
-    stack: ["Javascript ES6 modules", "CSS", "Webpack"],
+    stack: ["Javascript ES6 modules", "Sass", "Parcel"],
     features: [
       {
         header: "",
