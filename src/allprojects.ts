@@ -38,7 +38,7 @@ export const allProjects: Project[] = [
         alinea2: "",
       },
     ],
-    demo: "https://shorturl.at/hpxuM",
+    demo: "https://www.staatsliedenbuurtamsterdam.nl/nl",
     code: "https://github.com/Noud63/staatsliedenbuurt_amsterdam"
   },
   {
@@ -151,7 +151,7 @@ export const allProjects: Project[] = [
         alinea2: "",
       },
     ],
-    demo: "",
+    demo: "https://food-freak.vercel.app/",
     code: "https://github.com/Noud63/food_freak"
   },
   {
